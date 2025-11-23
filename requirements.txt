@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+mediapipe
+opencv-python-headless
+moviepy
+numpy
+scikit-learn
+deepface
+tf-keras==2.19.0
+tensorflow==2.19.1
+Pillow
